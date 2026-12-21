@@ -1,0 +1,5 @@
+name: top-conference-sota-narrative-en
+title: Top-conference SOTA + narrative research strategy (English)
+description: Use when choosing or validating a research topic aimed at a top venue, deciding whether a benchmark and metric can carry a SOTA claim, combining two techniques (A+B), designing an efficiency trade-off or a math-based correction, shortening AI-assisted experiment iteration, simplifying a stitched-together method, shaping a paper narrative, auditing reviewer first impressions, or mining papers for the next idea.
+category: Work and knowledge
+include_in_prompt: true
